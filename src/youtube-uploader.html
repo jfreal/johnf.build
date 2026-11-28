@@ -1,0 +1,158 @@
+---json
+{
+  "title": "YouTube Uploader Privacy & Terms · John Farrell",
+  "description": "Privacy policy and terms for the johnf.build YouTube uploader, a private tool John uses to post videos to his own YouTube channels.",
+  "noindex": true,
+  "eleventyExcludeFromCollections": true
+}
+---
+        <section class="hero">
+            <div class="wrap hero-inner">
+                <p class="eyebrow">The johnf.build YouTube uploader</p>
+                <h1>
+                    A private tool that <span class="hand hand--coral">uploads</span> my videos.
+                </h1>
+                <p class="lede">
+                    This page is the privacy policy and terms of service for the johnf.build
+                    YouTube uploader. It is a small command-line tool that runs on my own
+                    computer and posts videos to YouTube channels I own or manage. It is not
+                    a public app, and nobody else can sign up for it.
+                </p>
+                <p>Last updated: 28 November 2026.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap two-col">
+                <div class="two-col-main">
+                    <h2>What it does</h2>
+                    <ul class="fun-list">
+                        <li>Uploads a video file from my computer to one of my YouTube channels.</li>
+                        <li>Sets that video's title, description, tags and privacy (public, unlisted or private).</li>
+                        <li>Reads back the channel's name and the video's status, to check the upload went where I meant it to.</li>
+                    </ul>
+                    <p>
+                        That's the whole job. It does not read comments, analytics, subscribers,
+                        or anything about other people's channels.
+                    </p>
+                </div>
+                <aside class="margin-note">
+                    <p class="note-hand">
+                        One file in, one video out. Then it goes back to sleep.
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap two-col">
+                <div class="two-col-main">
+                    <h2>What Google data it uses</h2>
+                    <p>
+                        It signs in with Google and asks for two YouTube permissions (Google calls
+                        them scopes):
+                    </p>
+                    <ul class="fun-list">
+                        <li><code>youtube.upload</code>: to upload videos and set their details.</li>
+                        <li><code>youtube.readonly</code>: to read the channel name and the uploaded video's status.</li>
+                    </ul>
+                    <p>
+                        It uses this access only to upload and check videos on the channel that
+                        signed in. It never uses YouTube or Google data for ads, profiling, or
+                        training any AI model.
+                    </p>
+                </div>
+                <aside class="margin-note">
+                    <p class="note-hand">
+                        Two permissions. Both about my own videos.
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap two-col">
+                <div class="two-col-main">
+                    <h2>Where the data lives</h2>
+                    <ul class="fun-list">
+                        <li>The sign-in token for each channel is saved as a file on my own computer, and nowhere else.</li>
+                        <li>There is no server, no database, and no cloud copy. The tool talks straight to YouTube.</li>
+                        <li>It collects no analytics and sets no cookies.</li>
+                        <li>It shares nothing with anyone. No data is sold, rented or passed on.</li>
+                    </ul>
+                    <p>
+                        Deleting the token file, or removing access (below), ends the tool's
+                        access to that channel.
+                    </p>
+                </div>
+                <aside class="margin-note">
+                    <p class="note-hand">
+                        No server means nothing to leak. (A rare win for laziness.)
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap two-col">
+                <div class="two-col-main">
+                    <h2>How to remove access</h2>
+                    <p>
+                        Any Google account that signed in can take the tool's access away at any
+                        time on the Google security page:
+                        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.
+                        Pick "johnf.build" and remove it. The saved token stops working the
+                        moment you do.
+                    </p>
+                </div>
+                <aside class="margin-note">
+                    <p class="note-hand">
+                        One click and it's locked out.
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <section id="terms">
+            <div class="wrap two-col">
+                <div class="two-col-main">
+                    <h2>Terms</h2>
+                    <ul class="fun-list">
+                        <li>
+                            The tool uses YouTube API Services. By using it you agree to the
+                            <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>.
+                        </li>
+                        <li>
+                            Google's handling of your data is covered by the
+                            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+                        </li>
+                        <li>
+                            The tool is for my own channels and the channels I manage. It is
+                            provided as is, with no warranty.
+                        </li>
+                        <li>
+                            If this page changes, the date at the top changes with it.
+                        </li>
+                    </ul>
+                </div>
+                <aside class="margin-note">
+                    <p class="note-hand">
+                        The fine print, kept short on purpose.
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <h2>Contact</h2>
+                <p>
+                    Questions about this tool or your data: reach me on
+                    <a href="{{ site.github }}" target="_blank" rel="noopener">GitHub</a> or
+                    <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>.
+                </p>
+                <div class="button-row">
+                    <a href="/" class="product-cta">← Back to portfolio</a>
+                </div>
+            </div>
+        </section>

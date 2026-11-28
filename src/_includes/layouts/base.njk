@@ -27,6 +27,9 @@
     </script>
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}" />
+{%- if noindex %}
+    <meta name="robots" content="noindex" />
+{%- endif %}
 {%- set canonical = site.url + (page.url | cleanUrl) %}
     <link rel="canonical" href="{{ canonical }}" />
 {% if ogTitle %}

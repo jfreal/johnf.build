@@ -119,6 +119,15 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
   card shows those as a command list instead (NightForge). An optional `logo`
   sits in that card's corner and above the product page's title. A product with no
   `url` (a private repo) gets no "Visit" link.
+- **`/youtube-uploader` is for Google, not readers.** It is the privacy policy and terms
+  page for John's private YouTube upload tool (`tools/youtube-upload/` in ForgeMaster, Google
+  OAuth app named "johnf.build"). Google's OAuth consent screen points at it, so it must stay
+  live at that URL and stay true to what the tool does (scopes `youtube.upload` and
+  `youtube.readonly`, tokens only on John's computer, nothing shared). It is unlinked on
+  purpose: keep it out of the nav, `articles.json`, `stories.json` and the sitemap
+  (`eleventyExcludeFromCollections: true`), and keep `"noindex": true` (base.njk turns that
+  into a robots meta tag). It is not the site's own privacy policy and does not cover other
+  projects. Change the page when the tool's scopes or storage change, and bump its date.
 - `src/sitemap.njk` and `src/robots.njk` build `/sitemap.xml` and `/robots.txt`.
   Each sitemap `<lastmod>` is the last git commit to touch the page's file,
   plus any data files in its `lastmodFrom` front matter (`lastModified` filter
