@@ -224,7 +224,7 @@
   "https://pheidi.training/support/": "2026-11-27",
   "https://pheidi.training/terms/": "2026-11-15",
   "https://pheidi.training/tools/": "2026-11-02",
-  "https://pheidi.training/updates/": "2026-11-29",
+  "https://pheidi.training/updates/": "2026-12-02",
   "https://pheidi.training/updates/2026-08-11-regenerating-your-plan-no-longer-erases-your-beginner-ramp/": "2026-08-11",
   "https://pheidi.training/updates/2026-08-11-your-beginner-ramp-weeks-stop-ghosting-you-after-refresh/": "2026-08-11",
   "https://pheidi.training/updates/2026-08-14-elite-plan-calendars-stopped-dying-on-doubles-days/": "2026-08-14",
@@ -331,5 +331,7 @@
   "https://pheidi.training/updates/2026-11-27-plan-sharing-questions-now-have-answers-on-the-guide-itself/": "2026-11-27",
   "https://pheidi.training/updates/2026-11-29-dropped-connection-no-longer-locks-out-your-retry/": "2026-11-29",
   "https://pheidi.training/updates/2026-11-29-nightly-android-tests-stop-re-running-the-recorder-when-it-hasnt/": "2026-11-29",
-  "https://pheidi.training/updates/2026-11-29-pheidis-feature-videos-now-have-a-record-so-the-social-channels-can/": "2026-11-29"
+  "https://pheidi.training/updates/2026-11-29-pheidis-feature-videos-now-have-a-record-so-the-social-channels-can/": "2026-11-29",
+  "https://pheidi.training/updates/2026-12-02-assistant-connections-stay-quick-no-matter-how-long-theyve-been-linked/": "2026-12-02",
+  "https://pheidi.training/updates/2026-12-02-fewer-false-alarms-in-pheidis-health-checks/": "2026-12-02"
 }
