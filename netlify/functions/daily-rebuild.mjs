@@ -1,6 +1,6 @@
 /* Daily rebuild, so product changelogs stay fresh.
  *
- * The product cards and pages read Merge & Tell changelogs at build time
+ * The product cards and pages read each product's changelog feed at build time
  * (lib/changelog.js). Without this, a new entry only shows up on the next push.
  *
  * Setup: Netlify → Site configuration → Build & deploy → Build hooks →

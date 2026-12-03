@@ -2,24 +2,12 @@
     "_readme": "The web of projects on /stack and the 'How it fits' box on each product page. Nodes are the dots; x/y place them in the 960x560 diagram. Links are proven integrations only: each one must point at something real in the repos. status 'planned' draws dashed and says so. 'story' is a case study URL, when one exists. Chapters are the build order, oldest first. Dates come from git history.",
     "nodes": [
         { "key": "pheidi", "name": "Pheidi", "label": ["Pheidi"], "x": 180, "y": 150, "core": true, "href": "/pheidi" },
-        { "key": "merge-and-tell", "name": "Merge & Tell", "label": ["Merge &", "Tell"], "x": 700, "y": 150, "core": true, "href": "/merge-and-tell" },
         { "key": "nightforge", "name": "NightForge", "label": ["NightForge"], "x": 180, "y": 420, "core": true, "href": "/nightforge" },
-        { "key": "screenery", "name": "Screenery", "label": ["Screenery"], "x": 700, "y": 420, "core": true, "href": "/screenery" },
+        { "key": "screenery", "name": "Screenery", "label": ["Screenery"], "x": 700, "y": 150, "core": true, "href": "/screenery" },
         { "key": "johnf-build", "name": "This site", "label": ["this", "site"], "x": 440, "y": 285, "core": false, "href": "/stack" },
-        { "key": "eventbell", "name": "EventBell", "label": ["EventBell"], "x": 440, "y": 60, "core": false, "href": "/eventbell" },
-        { "key": "auspex-fatalis", "name": "Auspex Fatalis", "label": ["Auspex", "Fatalis"], "x": 880, "y": 285, "core": false, "href": "/auspex-fatalis" }
+        { "key": "auspex-fatalis", "name": "Auspex Fatalis", "label": ["Auspex", "Fatalis"], "x": 700, "y": 420, "core": false, "href": "/auspex-fatalis" }
     ],
     "links": [
-        {
-            "from": "merge-and-tell", "to": "pheidi",
-            "says": "Drafts the posts for every Pheidi merge, for @pheiditraining on X, Bluesky, and Mastodon.",
-            "story": "/shipping-out-loud"
-        },
-        {
-            "from": "pheidi", "to": "merge-and-tell",
-            "says": "First real customer. A Pheidi PR where three cards disagreed about one channel rebuilt Merge & Tell's PR page.",
-            "story": "/shipping-out-loud"
-        },
         {
             "from": "screenery", "to": "pheidi",
             "says": "Hosts Pheidi's docs screenshots, Play Store shots, and listing video. A test fails the build if the pictures and the pages drift apart.",
@@ -41,18 +29,9 @@
             "story": "/three-sweeps-drifted"
         },
         {
-            "from": "nightforge", "to": "merge-and-tell",
-            "says": "Runs Merge & Tell's weekly docs sweep and CodeRabbit re-reviews.",
-            "story": "/three-sweeps-drifted"
-        },
-        {
             "from": "nightforge", "to": "auspex-fatalis",
             "says": "Runs the Auspex Fatalis docs sweep through its own sync-docs port.",
             "story": "/three-sweeps-drifted"
-        },
-        {
-            "from": "screenery", "to": "merge-and-tell",
-            "says": "Reshoots every Merge & Tell screen on each merge. Public pages use Screenery shots by name, as a rule."
         },
         {
             "from": "screenery", "to": "auspex-fatalis",
@@ -61,28 +40,6 @@
         {
             "from": "screenery", "to": "johnf-build",
             "says": "Every live screenshot on this site. Nobody here exports a PNG by hand."
-        },
-        {
-            "from": "merge-and-tell", "to": "johnf-build",
-            "says": "Writes the 'Recent updates' on the product pages here, from the PRs that shipped them."
-        },
-        {
-            "from": "merge-and-tell", "to": "auspex-fatalis",
-            "says": "Drafts the posts for Auspex Fatalis merges, steered by the repo's .marketing.yml."
-        },
-        {
-            "from": "eventbell", "to": "merge-and-tell",
-            "says": "EventBell's placeholder splash page taught Merge & Tell to leave a field empty instead of inventing one."
-        },
-        {
-            "from": "merge-and-tell", "to": "screenery",
-            "says": "Screenery's merges get drafted posts too.",
-            "status": "planned"
-        },
-        {
-            "from": "merge-and-tell", "to": "nightforge",
-            "says": "NightForge's skill changes get drafted posts too.",
-            "status": "planned"
         }
     ],
     "chapters": [
@@ -98,7 +55,7 @@
             "date": "2026-07-19",
             "when": "July 2026",
             "title": "Then nobody heard about it",
-            "body": "Pheidi was shipping every day and telling zero people. I'd merge a two-day fix and already be on the next branch. So I built Merge & Tell: every merged PR becomes a drafted post, and I only have to say yes."
+            "body": "Pheidi was shipping every day and telling zero people. I'd merge a two-day fix and already be on the next branch. So I built Merge & Tell: every merged PR became a drafted post, and I only had to say yes. It's retired now (December 2026), folded into my own tooling, but it's why every product here publishes a changelog."
         },
         {
             "key": "nightforge",
@@ -119,7 +76,7 @@
             "date": "2026-09-29",
             "when": "Now",
             "title": "And then this site",
-            "body": "The page you're reading pulls its screenshots from Screenery and its update notes from Merge & Tell. It's less a portfolio and more the place where all of it lands."
+            "body": "The page you're reading pulls its screenshots from Screenery and its update notes from each product's own changelog. It's less a portfolio and more the place where all of it lands."
         }
     ]
 }

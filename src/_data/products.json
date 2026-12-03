@@ -28,36 +28,7 @@
                 { "asset": "desktop/export/watch", "alt": "The export panel offering the next workout or the whole block as Garmin .fit files.", "caption": "Send the next workout, or the whole block, to a Garmin." }
             ]
         },
-        "changelog": "CHANGELOG_PHEIDI_URL"
-    },
-    {
-        "key": "merge-and-tell",
-        "name": "Merge & Tell",
-        "tag": "Dev marketing · SaaS · 2026",
-        "desc": "Watches merged pull requests and drafts the posts about them for X, Bluesky, LinkedIn, Discord, and a changelog. A human approves every draft before it goes out. It wrote the update notes on this site, too.",
-        "meta": "Merge & Tell watches merged pull requests and drafts the posts for X, Bluesky, LinkedIn, Discord, and a changelog. A human approves every draft.",
-        "url": "https://merge.tel",
-        "urlLabel": "merge.tel",
-        "page": "merge-and-tell",
-        "about": [
-            "Shipping is the easy part. Telling anyone about it is where solo builders go quiet. Merge & Tell reads the diff of every merged pull request and drafts posts for the networks you pick, in your product's voice, aimed at the customer you describe.",
-            "Nothing posts until you approve it, and then it goes out from your own accounts. No third-party scheduler in the middle. The changelogs on this site come straight out of it."
-        ],
-        "note": "You build. It tells people.",
-        "screenery": {
-            "project": "jfreal/mergetel",
-            "hero": "marketing/home",
-            "heroAlt": "The Merge & Tell homepage: \"You've never shipped more. Nobody's heard a thing.\" next to a merged pull request and the post it drafted.",
-            "shape": "wide",
-            "gallery": [
-                { "asset": "marketing/home", "alt": "The homepage, showing a real merged pull request and the Bluesky post drafted from it.", "caption": "A real PR from this repo, and the post it drafted." },
-                { "asset": "app/dashboard", "alt": "The dashboard with a year-long posting heatmap and posting frequency per product.", "caption": "The dashboard. A posting streak heatmap, because guilt works." },
-                { "asset": "app/pr-feed", "alt": "The PR feed listing merged pull requests with what the filter decided for each.", "caption": "Every merge, and what happened to it." },
-                { "asset": "app/compose", "alt": "The compose screen with channel checkboxes and per-network character counts.", "caption": "One-off posts go through the same queue and limits." },
-                { "asset": "app/publish-queue", "alt": "The publish queue with failed posts showing the network's own error and a retry button.", "caption": "When a post fails, the queue says exactly why." }
-            ]
-        },
-        "changelog": "CHANGELOG_MERGETEL_URL"
+        "changelogUrl": "https://pheidi.training/changelog.json"
     },
     {
         "key": "nightforge",
@@ -126,7 +97,7 @@
                 { "asset": "organizer/recap/mobile", "alt": "Organizer settings for the weekly recap, including a season premise box.", "caption": "Organizers can have Claude write each week's recap, steered by the season's lore." }
             ]
         },
-        "changelog": "CHANGELOG_AUXF_URL"
+        "changelogUrl": "https://pairingsup.com/changelog.json"
     },
     {
         "key": "wooden-nutmeg",
