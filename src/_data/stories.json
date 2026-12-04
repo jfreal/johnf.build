@@ -3,7 +3,7 @@
         "url": "/shipping-out-loud",
         "title": "My running app's pull requests write their own posts",
         "pair": "Merge & Tell × Pheidi",
-        "desc": "I shipped Pheidi every day and told nobody. Merge & Tell turns each merge into a drafted post. Then a Pheidi PR where three cards disagreed rebuilt Merge & Tell's own PR page."
+        "desc": "I shipped Pheidi every day and told nobody. Merge & Tell turned each merge into a drafted post. Then a Pheidi PR where three cards disagreed rebuilt Merge & Tell's own PR page."
     },
     {
         "url": "/screenshots-that-fail-the-build",

@@ -1,7 +1,7 @@
 ---js
 // One page per product that has a `page` slug in src/_data/products.json.
-// Screenshots come from Screenery and updates from Merge & Tell, both via
-// src/_data/productLive.js at build time.
+// Screenshots come from Screenery and updates from each product's own changelog
+// feed, both via src/_data/productLive.js at build time.
 const pagination = {
     data: "products",
     size: 1,
@@ -135,8 +135,8 @@ const eleventyComputed = {
             <div class="wrap">
                 <h2>Recent updates</h2>
                 <p class="section-lede">
-                    Written by <a href="/merge-and-tell">Merge &amp; Tell</a>
-                    from the pull requests that shipped them.
+                    Straight from the changelog, one entry per pull request
+                    that shipped it.
                 </p>
                 <ol class="update-list">
 {%- for entry in live.changelog %}

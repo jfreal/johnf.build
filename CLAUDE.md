@@ -43,7 +43,7 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
 - **Hero h1.** Three short lines, handwritten accents on key verbs/nouns. Keep it physical: `build`, `ship`, `show`. AI sits in the hand font because it's the new beat.
 - **"Start here" card.** The home page's one conversion. It sends readers to `/stack`.
 - **Case studies.** One project helping another, told with the real PR, the real bug, the real number. Private repos: name the PR ("Pheidi PR #627"), don't link it. Every claim must be something the code does today. Anything not wired up yet is `"status": "planned"` in `stack.json` and says so.
-- **The build order is Pheidi, Merge & Tell, NightForge, Screenery** (dates from git). Tell it in that order.
+- **The build order is Pheidi, Merge & Tell, NightForge, Screenery** (dates from git). Tell it in that order. Merge & Tell was retired in December 2026: tell it as history, never as a live product.
 - **About section.** Three paragraphs, max. Mechanics, then the operations point, then the humans-are-the-fun-part close. Snark goes in the middle paragraph, never the close.
 - **Product cards.** 2–4 sentences. What it is, who it's for or how it came to be, one tangible detail.
 - **Testimonials.** Verbatim quotes. Do not edit the voice of the person being quoted.
@@ -97,16 +97,16 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
   Words live there; a product page uses `meta` (if set) as its meta
   description, since `desc` often runs past 160 characters; `src/_data/productLive.js` adds the live parts at build
   time: Screenery screenshots (`lib/screenery.js`, public gallery API, card
-  shot = `screenery.hero`) and the Merge & Tell changelog (`lib/changelog.js`).
+  shot = `screenery.hero`) and the product's changelog (`lib/changelog.js`).
   A product with a `page` slug also gets `/<slug>` from `src/product.html`
-  (gallery + recent updates). Changelog feed URLs are secrets: each product
-  names an env var (`CHANGELOG_PHEIDI_URL` etc.) set in Netlify, never
-  committed. A Screenery asset name that isn't on `@latest` fails the build on
-  purpose. Content only refreshes on a deploy, so `netlify/functions/daily-rebuild.mjs`
-  hits a build hook (`NETLIFY_BUILD_HOOK_URL`) every morning. Scopes matter:
-  the `CHANGELOG_*` vars are read during the build (Builds scope), while
-  `NETLIFY_BUILD_HOOK_URL` is read by the function at run time, so it needs
-  the Functions scope. Without it the function quietly skips the rebuild.
+  (gallery + recent updates). Each product publishes its own public JSON Feed
+  (`changelogUrl` in products.json, e.g. `https://pheidi.training/changelog.json`).
+  A dead or not-yet-live feed only warns. A Screenery asset name that isn't on
+  `@latest` fails the build on purpose. Content only refreshes on a deploy, so
+  `netlify/functions/daily-rebuild.mjs` hits a build hook
+  (`NETLIFY_BUILD_HOOK_URL`) every morning. That var is read by the function
+  at run time, so it needs the Functions scope. Without it the function
+  quietly skips the rebuild.
 - **The stack** (`/stack`) comes from `src/_data/stack.json`: `nodes`
   (dots, placed by x/y in a 960x520 diagram), `links` (proven integrations,
   one line each, optional `story` URL, `"status": "planned"` draws dashed),

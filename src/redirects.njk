@@ -11,6 +11,10 @@ eleventyExcludeFromCollections: true
 # the file and skips the redirect. The home page's url is already "/", so
 # the loop skips it and it gets its own line.
 /index.html  /  301!
+# Retired products. Merge & Tell shut down in December 2026; send its old
+# page home instead of to a 404.
+/merge-and-tell  /  301
+/merge-and-tell.html  /  301
 {%- for entry in collections.all %}
 {%- set clean = entry.url | cleanUrl %}
 {%- if clean != entry.url %}
