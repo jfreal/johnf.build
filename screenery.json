@@ -20,9 +20,13 @@
   "https://app.screenery.dev/skills.txt": "",
   "https://app.screenery.dev/skills/screenery-compare.md": "",
   "https://app.screenery.dev/skills/screenery-demo-video.md": "",
+  "https://app.screenery.dev/skills/screenery-design.md": "",
+  "https://app.screenery.dev/skills/screenery-email-screenshots.md": "",
   "https://app.screenery.dev/skills/screenery-embed.md": "",
   "https://app.screenery.dev/skills/screenery-eval.md": "",
+  "https://app.screenery.dev/skills/screenery-pdf-screenshots.md": "",
   "https://app.screenery.dev/skills/screenery-play-screenshots.md": "",
   "https://app.screenery.dev/skills/screenery-playwright-goldens.md": "",
-  "https://app.screenery.dev/skills/screenery-screenshots.md": ""
+  "https://app.screenery.dev/skills/screenery-screenshots.md": "",
+  "https://app.screenery.dev/skills/screenery-terminal-screenshots.md": ""
 }
