@@ -9,8 +9,9 @@
     "url": "https://github.com/jfreal/johnf.build.git"
   },
   "scripts": {
-    "build": "eleventy",
-    "start": "eleventy --serve --port 8765"
+    "build": "eleventy && node scripts/check-orphans.js",
+    "start": "eleventy --serve --port 8765",
+    "test": "node scripts/check-orphans.js"
   },
   "dependencies": {
     "@11ty/eleventy": "^3.1.6"

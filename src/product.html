@@ -50,6 +50,14 @@ const eleventyComputed = {
 {%- for para in product.about %}
                     <p>{{ para }}</p>
 {%- endfor %}
+{%- if product.related %}
+                    <h3>Related</h3>
+                    <ul class="fun-list">
+{%- for link in product.related %}
+                        <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+{%- endfor %}
+                    </ul>
+{%- endif %}
                 </div>
 {%- if product.note %}
                 <aside class="margin-note">

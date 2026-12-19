@@ -128,6 +128,13 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
   (`eleventyExcludeFromCollections: true`), and keep `"noindex": true` (base.njk turns that
   into a robots meta tag). It is not the site's own privacy policy and does not cover other
   projects. Change the page when the tool's scopes or storage change, and bump its date.
+- **No orphan pages.** `npm run build` ends with `scripts/check-orphans.js`
+  (also `npm test`), which fails when a page in the sitemap has no link from
+  any other built page. A one-off page that isn't a product card or an article
+  gets linked from a relevant product page through that product's `related`
+  list in `products.json` (the Kill Team reminder hangs off KT24 Calculator and
+  EventBell). A page meant to stay unlinked must also stay out of the sitemap,
+  like `/youtube-uploader`.
 - `src/sitemap.njk` and `src/robots.njk` build `/sitemap.xml` and `/robots.txt`.
   Each sitemap `<lastmod>` is the last git commit to touch the page's file,
   plus any data files in its `lastmodFrom` front matter (`lastModified` filter

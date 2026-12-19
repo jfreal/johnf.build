@@ -143,6 +143,9 @@
             "Discord has scheduled events, but people tend to notice them after they've started. EventBell attaches reminders to a server's events and posts them through a channel webhook, on time, in everyone's time zone.",
             "It only reads your events. It never creates or edits them. The main way to set it up is an MCP server, so you can just tell your agent what you want. A small web console covers the rest."
         ],
+        "related": [
+            { "url": "/kill-team-alert", "label": "The Kill Team Night reminder, a much smaller Discord bot that only posts" }
+        ],
         "image": { "src": "./img/eventbell.jpg", "alt": "The EventBell homepage: \"Your Discord events announce themselves.\"" }
     },
     {
@@ -161,6 +164,9 @@
             "Shooting and fighting each get their own view. Set the dice and the saves, switch on weapon rules like Balanced, Ceaseless, Rending, Severe, and Shock, and it charts the odds of every damage total.",
             "The comparison matrix is the part I actually wanted. Two weapon setups, every defender save, each cell colored by which one hurts more. \"What kills what\" becomes one table instead of a notebook page.",
             "Every setting lives in the URL, so a matchup is a link you can drop in the group chat (and settle the argument before dice hit the table)."
+        ],
+        "related": [
+            { "url": "/kill-team-alert", "label": "The Kill Team Night reminder for our Lotus Games group" }
         ],
         "image": { "src": "./img/ktcalc.png", "alt": "KT24 Calculator screenshot" }
     },
