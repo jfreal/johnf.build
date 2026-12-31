@@ -36,6 +36,10 @@
 .floor-robot:focus-visible, .floor-scroll:focus-visible { outline-color: var(--yellow); outline-offset: -4px; }
 .floor-say {
     position: absolute;
+    /* Until a robot is asked, park it at the top. Left at its static spot below the
+       drawing, the empty box makes .floor-scroll scroll vertically. */
+    top: 0;
+    left: 50%;
     width: 230px;
     margin: 0;
     padding: 0.6rem 0.9rem;
@@ -183,7 +187,8 @@
 @keyframes nod { to{transform:rotate(9deg)}}
 .patrol { animation:pat 14s linear infinite}
 @keyframes pat { 0%{transform:translateX(-150px)}48%{transform:translateX(230px)}50%{transform:translateX(230px) scaleX(-1)}98%{transform:translateX(-150px) scaleX(-1)}100%{transform:translateX(-150px)}}
-.drive { animation:drive 17s linear infinite}
+/* The load passes in front of the signs, so clicks go through to them. */
+.drive { pointer-events: none; animation:drive 17s linear infinite}
 @keyframes drive { from{transform:translateX(-1180px)}to{transform:translateX(640px)}}
 .wobble { animation:wob .8s ease-in-out infinite alternate}
 @keyframes wob { from{transform:rotate(-2deg)}to{transform:rotate(3deg)}}
@@ -193,5 +198,7 @@
 .floor.is-stopped .floor-drawing * { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
     .floor-drawing * { animation: none !important; }
+    /* Park the forklift between the NightForge and Screenery signs, not on one. */
+    .drive { transform: translateX(-80px); }
     .floor-stop { display: none; }
 }

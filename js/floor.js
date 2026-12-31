@@ -39,5 +39,7 @@ floor.querySelectorAll('.floor-robot').forEach((robot) => {
         say.style.left = robot.dataset.sayLeft + '%';
         say.style.top = robot.dataset.sayTop + '%';
         say.textContent = lines[turn % lines.length];
+        // On a phone the drawing scrolls sideways, and the bubble can land past the edge.
+        say.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
 });
