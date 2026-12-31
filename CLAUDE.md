@@ -40,12 +40,21 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
 ## Section-specific notes
 
 - **The site's job.** Personal brand and marketing channel for John's projects, built in public. Not a job hunt: no "hire me," "open to roles," or résumé pitches. The spine is "every tool I built fixes a problem the last one made."
-- **Hero h1.** Three short lines, handwritten accents on key verbs/nouns. Keep it physical: `build`, `ship`, `show`. AI sits in the hand font because it's the new beat.
-- **"Start here" card.** The home page's one conversion. It sends readers to `/stack`.
+- **The bit.** The site is Farrell & Bots Software Works: John is the foreman,
+  the AI agents are the crew. Dry and played straight. The joke is about John
+  and the bots, never about the reader or real people's jobs. Every fact under
+  the joke is still true.
+- **Subpage h1s.** Short lines, with one or two key words in `.hand` (yellow).
+  Keep it physical: `build`, `ship`, `show`.
+- **The one conversion.** "See how they run each other" under the three
+  machines on the home page. It sends readers to `/stack`.
 - **Case studies.** One project helping another, told with the real PR, the real bug, the real number. Private repos: name the PR ("Pheidi PR #627"), don't link it. Every claim must be something the code does today. Anything not wired up yet is `"status": "planned"` in `stack.json` and says so.
 - **The build order is Pheidi, Merge & Tell, NightForge, Screenery** (dates from git). Tell it in that order. Merge & Tell was retired in December 2026: tell it as history, never as a live product.
-- **About section.** Three paragraphs, max. Mechanics, then the operations point, then the humans-are-the-fun-part close. Snark goes in the middle paragraph, never the close.
-- **Product cards.** 2–4 sentences. What it is, who it's for or how it came to be, one tangible detail.
+- **Front office (the about section).** Three paragraphs, max. Mechanics, then the
+  operations point, then the humans-are-the-fun-part close. The close stays warm.
+- **Machines and crates (home page).** A machine gets what it does plus the new
+  problem it caused. A crate gets one or two sentences and one tangible detail.
+- **Product `desc`.** 2–4 sentences. What it is, who it's for or how it came to be, one tangible detail.
 - **Testimonials.** Verbatim quotes. Do not edit the voice of the person being quoted.
 
 ## Style anti-patterns to reject
@@ -62,7 +71,7 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
 ## Build notes (not voice)
 
 - Static HTML, built with Eleventy. No client-side framework: what ships is
-  still plain HTML, one stylesheet, and about 80 lines of vanilla JS.
+  still plain HTML, two small stylesheets, and vanilla JS.
 - Pages live in `src/` as HTML with JSON front matter. The shared head, header,
   nav, and footer come from `src/_includes/layouts/base.njk`.
 - Front matter per page: `title` (keep it under 60 characters, suffix
@@ -91,13 +100,15 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
   carries its logo icon), hard-coded in `base.njk`, not in `articles.json`.
   LinkedIn and GitHub are icon links (`.nav-social`).
 - NightForge's page is hand-written (`src/nightforge.html`), not generated:
-  its product card uses `href` instead of `page`, so `src/product.html` doesn't
+  it uses `href` instead of `page` in products.json, so `src/product.html` doesn't
   also try to build `nightforge.html`.
-- **Product cards** come from `src/_data/products.json`, in display order.
-  Words live there; a product page uses `meta` (if set) as its meta
-  description, since `desc` often runs past 160 characters; `src/_data/productLive.js` adds the live parts at build
-  time: Screenery screenshots (`lib/screenery.js`, public gallery API, card
-  shot = `screenery.hero`) and the product's changelog (`lib/changelog.js`).
+- **Products** come from `src/_data/products.json`, in display order. On the
+  home page a product with a `station` is one of the three machines; the rest
+  are crates in the warehouse, worded by `crate`. A new product needs one or
+  the other. Product pages use `desc` and `about`, and `meta` (if set) as the
+  meta description, since `desc` often runs past 160 characters.
+  `src/_data/productLive.js` adds the live parts at build
+  time: Screenery screenshots (`lib/screenery.js`, public gallery API) and the product's changelog (`lib/changelog.js`).
   A product with a `page` slug also gets `/<slug>` from `src/product.html`
   (gallery + recent updates). Each product publishes its own public JSON Feed
   (`changelogUrl` in products.json, e.g. `https://pheidi.training/changelog.json`).
@@ -115,10 +126,12 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
   "How it fits" box on every product page. Add a link once and the diagram,
   the stack page list, and both product pages update. Case studies are listed
   in `src/_data/stories.json`; like Ordo, they stay out of `articles.json`.
-- A product with no screenshot can set `terminal` (a list of lines) and the
-  card shows those as a command list instead (NightForge). An optional `logo`
-  sits in that card's corner and above the product page's title. A product with no
-  `url` (a private repo) gets no "Visit" link.
+- An optional `logo` sits above a product page's title. A product with no `url`
+  (a private repo) gets no "Visit" link.
+- **The factory floor** (home page): the drawing is
+  `src/_includes/floor-drawing.njk`, its colors and motion are `css/floor.css`,
+  its clicks are `js/floor.js`, and what each robot says is
+  `src/_data/robots.json`. Rules for changing it are in `DESIGN.md`.
 - **`/youtube-uploader` is for Google, not readers.** It is the privacy policy and terms
   page for John's private YouTube upload tool (`tools/youtube-upload/` in ForgeMaster, Google
   OAuth app named "johnf.build"). Google's OAuth consent screen points at it, so it must stay
@@ -147,8 +160,9 @@ This is John's personal site. The writing voice is the whole point. Match it. Do
   the last snapshot, then submits what changed. Snapshots live on the
   `indexnow-snapshots` branch, because master only takes PRs. `"indexnow": false`
   on a product leaves it out. Details in `indexnow/README.md`.
-- Styles in `css/site.css`. Tiny vanilla JS in `js/site.js` (year stamp, scroll reveal).
+- Styles in `css/site.css`, plus `css/floor.css` on the home page only. Shared
+  JS in `js/site.js` (year stamp, Writing menu, the 90/90/90 calculator).
   Those, plus `img/`, `assets/`, and the favicons, pass through from the repo root.
-- Fonts: Fraunces (serif), Inter (sans), Caveat (handwritten accents).
+- Fonts: Alfa Slab One (signs and headings), Zilla Slab (everything else).
 - `npm start` serves at :8765 with live reload (or use `.claude/launch.json`).
   `npm run build` writes `_site/`, which is what Netlify publishes.

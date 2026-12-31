@@ -1,0 +1,7 @@
+[
+    {"key": "runner", "name": "runner", "left": 6.47, "top": 35.94, "width": 11.76, "sayLeft": 26.0, "sayTop": 44.0, "lines": ["Four miles in. I have not moved.", "The plan says rest day. I read the plan. I am the plan."]},
+    {"key": "blacksmith", "name": "blacksmith", "left": 43.75, "top": 42.97, "width": 13.97, "sayLeft": 51.0, "sayTop": 24.0, "lines": ["Found a bug. Hit it with a hammer. Tests pass.", "There were three of us. We did not agree. Now there is me."]},
+    {"key": "photographer", "name": "photographer", "left": 63.97, "top": 41.41, "width": 11.76, "sayLeft": 69.8, "sayTop": 16.0, "lines": ["Hold still. The button moved again.", "That screenshot is from Tuesday. Practically an antique."]},
+    {"key": "inspector", "name": "inspector", "left": 82.72, "top": 43.75, "width": 11.76, "sayLeft": 87.0, "sayTop": 24.0, "lines": ["It says done. I am checking what it means by done.", "90% of this is excellent. We are here about the rest."]},
+    {"key": "slacker", "name": "robot on the ledge", "left": 67.65, "top": 8.59, "width": 9.56, "sayLeft": 84.0, "sayTop": 13.0, "lines": ["I'm not stuck. I'm thinking.", "You're absolutely right. I should be working."]}
+]

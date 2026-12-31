@@ -1,0 +1,8 @@
+{#- Newest changelog entry for `product`, when its feed answered. -#}
+{%- set latest = productLive[product.key].changelog[0] -%}
+{%- if latest %}
+                        <p class="latest-update">
+                            <strong>Latest{% if latest.date %}, <time datetime="{{ latest.date }}">{{ latest.date | shortDate }}</time>{% endif %}:</strong>
+                            {{ latest.title }}
+                        </p>
+{%- endif %}

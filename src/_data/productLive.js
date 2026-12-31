@@ -9,7 +9,7 @@ const changelog = require("../../lib/changelog");
 module.exports = async function () {
     const entries = await Promise.all(
         products.map(async (product) => {
-            const shots = product.screenery ? await screenery.load(product) : { hero: null, gallery: [] };
+            const shots = product.screenery ? await screenery.load(product) : { gallery: [] };
             const updates = product.changelogUrl ? await changelog.load(product.changelogUrl) : [];
             return [product.key, { ...shots, changelog: updates }];
         }),

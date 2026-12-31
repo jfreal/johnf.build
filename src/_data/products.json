@@ -4,6 +4,7 @@
         "name": "Pheidi",
         "tag": "Running training plans · Side project · 2026",
         "desc": "Personalized running plans for 5K to marathon that reschedule when life happens. Built on polarized training and real sports science. Free.",
+        "station": { "when": "March 2026", "line": "Makes running plans that move when you get hurt or go on vacation. I needed one. It's past 700 commits now, so I may have overdone it.", "problem": "it needed a robot checking on it every night. Then so did everything else." },
         "url": "https://pheidi.training",
         "urlLabel": "pheidi.training",
         "page": "pheidi",
@@ -14,9 +15,6 @@
         "note": "Plans that bend instead of break.",
         "screenery": {
             "project": "jfreal/pheidi",
-            "hero": "desktop/plan/today",
-            "heroZoom": 1.5,
-            "heroAlt": "Pheidi's today screen: a 2.7 mile run with pace and heart-rate targets, above this week's schedule.",
             "shape": "wide",
             "gallery": [
                 { "asset": "desktop/plan/today", "alt": "Today's run with pace, heart rate, and effort targets, plus this week's days.", "caption": "Today's run, this week, and the season on one screen." },
@@ -35,29 +33,24 @@
         "name": "NightForge",
         "tag": "Claude Code skills · Open source · 2026",
         "desc": "The robot night shift for all my repos. One plugin of Claude Code skills that read the error logs, fix what broke, keep the docs honest, and spend the CodeRabbit reviews where they matter. Every project runs the same pipeline.",
+        "station": { "when": "August 2026", "line": "One night shift for every repo, after three separate ones stopped agreeing. Reads the error logs, fixes what broke, keeps the docs honest. I read a one-line report with coffee.", "problem": "everything worked and every picture of it was old." },
         "url": "https://jfreal.github.io/nightforge/",
         "urlLabel": "jfreal.github.io/nightforge",
         "href": "/nightforge",
-        "cta": "Bellows, anvils + install →",
         "about": [
             "Every one of my projects used to have its own hand-written nightly sweep. They drifted apart fast. NightForge is the one version they all share now: the pipeline is identical everywhere, each stack gets an adapter, and each project gets a short card with its names and quirks.",
             "The error sweep collects production errors, dedupes them against a ledger and the issue tracker, checks each one against the real source, files an issue, and hands it to a fix agent that opens a PR. The docs sweep runs each repo's own sync-docs audit once a week. The rest cover CI costs, CodeRabbit re-reviews, PR test plans, and cutting AI tells out of writing.",
             "It's public domain. Two commands install the whole set: claude plugin marketplace add jfreal/nightforge, then claude plugin install nightforge@nightforge."
         ],
         "note": "It runs while I sleep. I read the one-line report with coffee.",
-        "logo": { "src": "./img/nightforge-logo.png", "alt": "The NightForge logo: a dark cube with a glowing forge inside." },
-        "terminal": [
-            "claude plugin install nightforge@nightforge",
-            "nightforge:error-sweep",
-            "nightforge:docs-sweep",
-            "nightforge:coderabbit-sweep"
-        ]
+        "logo": { "src": "./img/nightforge-logo.png", "alt": "The NightForge logo: a dark cube with a glowing forge inside." }
     },
     {
         "key": "screenery",
         "name": "Screenery",
         "tag": "Dev tool · SaaS · 2026",
         "desc": "A package registry for product screenshots. CI pushes them on every build, and each one gets a URL that updates itself on release. The live screenshots on this page come from it.",
+        "station": { "when": "August 2026", "line": "Takes fresh screenshots on every build and keeps the same URL. The live screenshots on this site come from it.", "problem": "I'll let you know." },
         "meta": "A package registry for product screenshots. CI pushes them on every build, and each one gets a URL that updates itself on release.",
         "url": "https://app.screenery.dev",
         "urlLabel": "app.screenery.dev",
@@ -73,6 +66,7 @@
         "name": "Auspex Fatalis",
         "tag": "Kill Team league app · Side project · 2026",
         "desc": "Runs a small in-person Kill Team league from your phone. Score reporting, a schedule with no rematches, standings, and a finals bracket. Sign in with Discord, since that's where the league already hangs out.",
+        "crate": { "tag": "Kill Team league app, 2026", "line": "Runs a small in-person Kill Team league from your phone. Scores, standings, finals, no rematches." },
         "meta": "Runs a small in-person Kill Team league from your phone: score reporting, a no-rematch schedule, standings, and a finals bracket. Sign in with Discord.",
         "url": "https://auspexfatalis.com",
         "urlLabel": "auspexfatalis.com",
@@ -84,9 +78,6 @@
         "note": "Made for game night, not for spreadsheets.",
         "screenery": {
             "project": "jfreal/auxf",
-            "hero": "player/standings/desktop",
-            "heroAlt": "Auspex Fatalis league standings: a dark, gothic screen showing the player in second place of five.",
-            "heroZoom": 2.37,
             "shape": "tall",
             "gallery": [
                 { "asset": "player/home/mobile", "alt": "The player's matches screen with the next opponent and buttons to enter or live-score a result.", "caption": "Your matches: who's next and how it went." },
@@ -104,6 +95,7 @@
         "name": "Wooden Nutmeg",
         "tag": "Civic data · AI-assisted analysis · 2026",
         "desc": "Connecticut town budgets, traced to the primary sources. It started as eighteen years of Colchester budgets and now covers all 169 CT towns. Drafted with Claude, spot-checked against the source PDFs (yes, really).",
+        "crate": { "tag": "Civic data, 2026", "line": "Town budgets for all 169 Connecticut towns, traced to the source PDFs. (Yes, really.)" },
         "seoTitle": "Wooden Nutmeg: Connecticut Town Budgets",
         "meta": "Wooden Nutmeg puts the budgets of all 169 Connecticut towns on charts a resident can read in minutes, every number traced to a primary source.",
         "url": "https://woodennutmeg.com",
@@ -120,6 +112,7 @@
         "name": "Wake Windows",
         "tag": "Baby sleep planner · Side project · 2026",
         "desc": "A nap planner for parents of babies up to two years old. Give it age, wake windows, and bedtime, and it lays out the day. Suggestions are checked against published guidance, and everything stays on your device.",
+        "crate": { "tag": "Baby sleep planner, 2026", "line": "Give it the baby's age and bedtime and it lays out the naps. The baby has not read it." },
         "meta": "A nap planner for parents of babies up to two. Give it age, wake windows, and bedtime, and it lays out the day. Everything stays on your device.",
         "url": "https://wake-windows.netlify.app",
         "urlLabel": "wake-windows.netlify.app",
@@ -135,6 +128,7 @@
         "name": "EventBell",
         "tag": "Discord bot · Early days · 2026",
         "desc": "Your Discord events announce themselves. Pick a channel once and every scheduled event gets reminders, on time, in everyone's time zone. Setup runs through an MCP server, so your agent can do it (there's a small web console for the humans).",
+        "crate": { "tag": "Discord bot, early days", "line": "Your Discord events announce themselves, on time, in everyone's time zone." },
         "meta": "Your Discord events announce themselves. Pick a channel once and every scheduled event gets reminders, on time, in everyone's time zone.",
         "url": "https://eventbell.app",
         "urlLabel": "eventbell.app",
@@ -153,6 +147,7 @@
         "name": "KT24 Calculator",
         "tag": "Tabletop game tool · Side project",
         "desc": "A damage and probability calculator for Kill Team 2024. Compare attacker and defender matchups side by side. I took it over because I needed Vespid weapon math. Now I just keep it current.",
+        "crate": { "tag": "Tabletop game tool", "line": "Damage odds for Kill Team 2024. I took it over because I needed Vespid weapon math." },
         "seoTitle": "Ktcalc: Kill Team Damage Calculator (KT24)",
         "meta": "Kill Team damage calculator for KT24 at ktcalc.com. Set dice, saves and rules like Rending or Shock, see the odds of each damage total and share the link.",
         "url": "https://ktcalc.com",
@@ -175,6 +170,7 @@
         "name": "Onebag.Travel",
         "tag": "Travel community · Side project",
         "desc": "A community and resource hub for one-bag travelers. Built and run by me.",
+        "crate": { "tag": "Travel community", "line": "Bag specs and airline rules for people who travel with one bag. Running since 2017." },
         "meta": "Carry-on backpack specs, carry-on rules for nearly 200 airlines, and real packing lists for one-bag travelers. Run by a one-bag traveler since 2017.",
         "url": "https://onebag.travel",
         "urlLabel": "onebag.travel",
@@ -193,10 +189,10 @@
         "name": "Ordo Upcyclum",
         "tag": "E-commerce · 2024",
         "desc": "An e-commerce store for upcycled Warhammer 40k art. Built for a hobbyist who hates waste.",
+        "crate": { "tag": "E-commerce, 2024", "line": "A store for upcycled Warhammer 40k art. Built for a hobbyist who hates waste." },
         "url": "https://ordoupcyclum.com",
         "urlLabel": "ordoupcyclum.com",
         "href": "/ordo-upcyclum",
-        "cta": "Case study →",
         "image": { "src": "./img/ordo.png", "alt": "Ordo Upcyclum store" }
     },
     {
@@ -204,6 +200,7 @@
         "name": "Power Inbox Portal",
         "tag": "Customer web portal · Sr. Developer",
         "desc": "Customer self-service for a high-volume email platform. Lets users manage domains, senders, and deliverability without filing a ticket. ASP.NET on top of Service Bus and Redis.",
+        "crate": { "tag": "Customer web portal", "line": "Lets email customers fix their own domains and senders without filing a ticket." },
         "image": { "src": "./img/pi.jpg", "alt": "Power Inbox portal" }
     },
     {
@@ -211,6 +208,7 @@
         "name": "Movid HEP",
         "tag": "Health-tech startup · Co-founder & tech lead",
         "desc": "A health-tech startup I co-founded with a physical therapist who hated paper home-exercise programs. Notebook sketch to Startup Weekend Hartford 2012 winner to a real, revenue-generating business.",
+        "crate": { "tag": "Health-tech startup, co-founder", "line": "Notebook sketch to Startup Weekend Hartford 2012 winner to a business that made real money." },
         "image": { "src": "./img/movid-hep.PNG", "alt": "Movid HEP" }
     }
 ]
