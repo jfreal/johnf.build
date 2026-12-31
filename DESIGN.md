@@ -49,8 +49,8 @@ paper below, yellow notes taped to the side.
 - **Brick is the building.** The header and every hero are brick with cream
   text. Yellow marks the one or two words that matter in an h1.
 - **Yellow is safety paint.** Buttons, margin notes, scoreboard numbers, "you
-  are here." On brick, yellow text has to be large or bold: at body size it
-  misses AA.
+  are here." On brick, yellow is for large text only (24px, or bold from 18.7px):
+  smaller text misses AA, hover included.
 - **Brick text only on paper.** On cardboard it fails AA. Use ink there.
 - **The joke is in the objects, not the effects.** A plaque, a crate, a
   whistle. If a new section needs a look, ask what it would be in a factory.
@@ -76,5 +76,5 @@ paper below, yellow notes taped to the side.
 
 ## Accessibility
 
-WCAG 2.1 AA. Focus is a 4px outline (teal on paper, yellow on brick and on the
-floor). Every robot and sign works from the keyboard.
+WCAG 2.1 AA. Focus is a 4px outline: teal on paper, yellow on brick, on the floor
+and in the office, ink on cardboard. Every robot and sign works from the keyboard.

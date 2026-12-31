@@ -57,6 +57,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 :focus-visible { outline: 4px solid var(--teal); outline-offset: 3px; }
 .site-header :focus-visible, .hero :focus-visible { outline-color: var(--yellow); }
+.site-header .nav-menu :focus-visible { outline-color: var(--teal); outline-offset: -4px; }
 
 /* ----- Layout ----- */
 .wrap { width: min(100% - 3rem, 70rem); margin-inline: auto; }
@@ -100,7 +101,8 @@ pre code { overflow-wrap: normal; }
     color: var(--cream);
 }
 .site-header a, .hero a { color: inherit; }
-.site-header a:hover, .hero a:hover { color: var(--yellow); }
+/* Yellow on brick is only 3.6:1, too low for text this size. The thicker underline is the hover. */
+.site-header a:hover, .hero a:hover { color: var(--cream); }
 
 .header-inner {
     display: flex;
@@ -136,7 +138,7 @@ pre code { overflow-wrap: normal; }
     text-underline-offset: 0.2em;
 }
 .nav-writing > summary::-webkit-details-marker { display: none; }
-.nav-writing > summary:hover { color: var(--yellow); }
+.nav-writing > summary:not(.is-current):hover { text-decoration-thickness: 3px; }
 .nav-caret {
     width: 0.5rem;
     height: 0.5rem;

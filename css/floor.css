@@ -27,7 +27,7 @@
 .floor-scroll { overflow-x: auto; }
 .floor-stage { position: relative; min-width: 960px; }
 .floor-drawing { display: block; width: 100%; height: auto; }
-.floor-drawing .sign { font: 700 20px var(--font-body); text-anchor: middle; }
+.floor-drawing .sign { font: 400 17px var(--font-sign); text-anchor: middle; }
 .floor-drawing .sign:not([fill]) { fill: var(--ink); }
 .floor-drawing .snore { font-family: var(--font-sign); }
 .floor-drawing a:hover rect, .floor-drawing a:focus-visible rect { fill: var(--yellow); }
@@ -73,7 +73,7 @@
 @media (min-width: 50rem) { .station { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); } }
 .station h3 { margin: 0; font-size: clamp(1.7rem, 3.4vw, 2.5rem); }
 .station h3 a, .crate h3 a { color: inherit; }
-.station h3 a:hover, .crate h3 a:hover { color: var(--brick); }
+.station h3 a:hover { color: var(--brick); }
 .station-when { margin: 0.3rem 0 0; }
 .station-line { margin-bottom: 0.6rem; font-size: 1.1em; }
 .station-problem { margin: 0; font-weight: 700; color: var(--brick); }
@@ -82,6 +82,7 @@
 .office { background: #1f4a48; color: var(--cream); }
 .office a { color: var(--yellow); }
 .office a:hover { color: var(--cream); }
+.office :focus-visible { outline-color: var(--yellow); }
 .office-inner { display: grid; gap: 2.5rem 3.5rem; align-items: center; }
 @media (min-width: 56rem) { .office-inner { grid-template-columns: 26rem minmax(0, 1fr); } }
 .plaque {
@@ -124,6 +125,7 @@
         #d9ae72;
     border: var(--edge);
 }
+.crate :focus-visible { outline-color: var(--ink); }
 .crate h3 { margin: 0; }
 .crate p { margin: 0; }
 .crate .crate-tag { margin: 0.2rem 0 0.6rem; font-weight: 700; }
