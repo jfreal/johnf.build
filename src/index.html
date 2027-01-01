@@ -3,287 +3,234 @@
   "nav": "home",
   "title": "John Farrell · Building in public with a team of agents",
   "description": "John Farrell builds Pheidi, NightForge, and Screenery with a team of AI agents. Every tool fixes a problem the last one made.",
-  "ogTitle": "John Farrell · Building in public with a team of agents",
-  "ogDescription": "A running app and the robots and screenshots it needed. One person, a team of agents, all of it in the open.",
+  "ogTitle": "Farrell & Bots Software Works",
+  "ogDescription": "I'm the Farrell. The bots do the building. A running app and the robots and screenshots it needed, all of it in the open.",
   "ogType": "website",
-  "lastmodFrom": ["src/_data/products.json", "src/_data/stack.json"]
+  "lastmodFrom": ["src/_data/products.json"]
 }
 ---
-        <section class="hero hero--with-portrait">
+        <section class="hero hero--front">
             <div class="wrap hero-inner">
-              <div class="hero-copy">
-                <p class="eyebrow">Hi, I'm John <span class="wave" aria-hidden="true">👋</span></p>
-                <h1>
-                    I <span class="hand">build</span> products
-                    <br />
-                    with <span class="hand">AI</span> agents,
-                    <br />
-                    and <span class="hand hand--coral">show</span> my work.
-                </h1>
-                <p class="lede">
-                    I started with a running app I needed. It needed people
-                    to hear about it, so I built that too. Then that needed
-                    robots and screenshots. Twenty-plus years of writing code,
-                    and this is the most fun I've had doing it. This is where
-                    I write down how it's going, including the parts that broke.
-                </p>
-
-                <div class="looking-for">
-                    <p class="looking-for-label">Start here</p>
-                    <p class="looking-for-body">
-                        <strong>Every tool I built fixes a problem the last
-                        one made.</strong> See how Pheidi,
-                        NightForge, and Screenery run each other.
-                        <a href="/stack">The stack →</a>
+                <h1>Farrell &amp; Bots Software Works</h1>
+                <div class="hero-pitch">
+                    <p class="lede">
+                        I'm the Farrell. The bots do the building. I walk
+                        around with a clipboard and ask if it's tested.
                     </p>
-                </div>
-
-                <svg class="hero-squiggle" viewBox="0 0 320 14" aria-hidden="true">
-                    <path d="M2 8 Q 20 -2, 40 8 T 80 8 T 120 8 T 160 8 T 200 8 T 240 8 T 280 8 T 318 8"
-                        fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
-                </svg>
-              </div>
-
-              <figure class="hero-portrait">
-                  <span class="hero-portrait-tape" aria-hidden="true"></span>
-                  <img src="./img/me.png" alt="John Farrell, smiling at a bar"
-                      width="320" height="320" loading="eager" decoding="async" />
-                  <figcaption>That's me, smiling way too hard.</figcaption>
-              </figure>
-            </div>
-        </section>
-
-        <section class="stats">
-            <div class="wrap stats-grid">
-                <div class="stat">
-                    <p class="stat-num">~100<span class="stat-unit">/mo</span></p>
-                    <p class="stat-label">commits on side projects</p>
-                </div>
-                <div class="stat">
-                    <p class="stat-num">20+<span class="stat-unit">yrs</span></p>
-                    <p class="stat-label">shipping software</p>
-                </div>
-                <div class="stat">
-                    <p class="stat-num">4</p>
-                    <p class="stat-label">tools that run each other</p>
-                </div>
-                <div class="stat stat--hand">
-                    <p class="stat-num stat-num--hand">all in</p>
-                    <p class="stat-label">on agentic dev</p>
+                    <button class="button" type="button" id="whistle" hidden>Blow the quitting whistle</button>
                 </div>
             </div>
         </section>
 
-        <section class="stack-teaser" id="stack">
-            <div class="wrap">
-                <h2>What I'm building</h2>
-                <p class="section-lede">
-                    Four tools, one person, and a lot of arrows. Every arrow is
-                    something one project really does for another. Click one
-                    for the story.
-                </p>
-{% include "stack-diagram.njk" %}
-                <div class="button-row">
-                    <a href="/stack" class="product-cta">How it happened, in order →</a>
-                </div>
-            </div>
-        </section>
-
-        <section class="about" id="about">
-            <div class="wrap two-col">
-                <div class="two-col-main">
-                    <h2>How I work now</h2>
-                    <p>
-                        I run agents like a small team. On a hot side
-                        project I'll push close to a hundred commits in a
-                        month: researched, planned, written, reviewed,
-                        shipped, with me in the loop the whole way. Claude
-                        Code, sub-agents, MCP servers, evals. Daily
-                        drivers, all of it.
-                    </p>
-                    <p>
-                        The interesting part isn't the prompts. (Sorry,
-                        prompt engineers.) It's the
-                        <strong>operations</strong> around them. Where to
-                        put a harness. How to design feedback so the agent
-                        actually learns from the codebase. When to spin
-                        off parallel work. When to slow down and demand a
-                        human review. It's the whole reason I keep harping on
-                        my <a href="/ninety-ninety-ninety-theory">90/90/90
-                        theory</a>: everyone ships 90%, and the last ten points
-                        are the whole game.
-                    </p>
-                    <p>
-                        Underneath all of it I'm the same person who likes
-                        being in the thick of it: talking to users,
-                        debating tradeoffs, pushing things out the door. I
-                        believe in
-                        <a href="https://en.wikipedia.org/wiki/Servant_leadership" target="_blank" rel="noopener">servant
-                            leadership</a>. Software is easy. Humans are
-                        the genuinely hard part, and the genuinely fun
-                        part.
-                    </p>
-                </div>
-                <aside class="margin-note">
-                    <p class="note-hand">
-                        Twenty years of taste, scaled up by tools that
-                        finally keep up.
-                    </p>
-                </aside>
-            </div>
-            <div class="wrap">
-                <div class="aside aside--block">EQ &gt; IQ. Agents &gt; alone.</div>
-            </div>
-        </section>
-
-        <section class="products" id="products">
-            <div class="wrap">
-                <h2>Everything I'm building</h2>
-                <p class="section-lede">
-                    The top of this list is what I'm building right now. The
-                    bottom is how I got here. Shipping software since 1999.
-                </p>
-
-                <div class="product-grid">
-{%- for product in products %}
-{% include "product-card.njk" %}
+        <section class="floor" id="floor" aria-label="The factory floor">
+            <script>
+                // Here, not in floor.js, so a night visitor never sees a flash of day.
+                (function (floor) {
+                    var hour = new Date().getHours();
+                    if (hour >= 21 || hour < 6) floor.dataset.shift = 'night';
+                })(document.currentScript.parentElement);
+            </script>
+            <div class="floor-scroll" tabindex="0" role="region" aria-label="Factory drawing, scrolls sideways on small screens">
+                <div class="floor-stage">
+{% include "floor-drawing.njk" %}
+{%- for robot in robots %}
+                    <button class="floor-robot" type="button" hidden aria-label="Ask the {{ robot.name }} what it's doing"
+                        style="left:{{ robot.left }}%;top:{{ robot.top }}%;width:{{ robot.width }}%"
+                        data-say-left="{{ robot.sayLeft }}" data-say-top="{{ robot.sayTop }}"
+                        data-lines="{{ robot.lines | dump }}"></button>
 {%- endfor %}
+                    <p class="floor-say" role="status"></p>
                 </div>
             </div>
+            <p class="floor-swipe">Swipe to walk the floor. Tap a robot to bother it.</p>
+            <p class="floor-caption" id="floor-caption" aria-live="polite">The bots build it. I ask if it's tested.</p>
+            <button class="floor-stop" type="button" id="line-switch" hidden>Stop the line</button>
         </section>
 
-        <section class="teams" id="teams">
+        <section id="products">
             <div class="wrap">
-                <h2>Before the side projects took over</h2>
+                <h2>Three machines, in the order things went wrong</h2>
                 <p class="section-lede">
-                    The most rewarding thing I've done professionally was
-                    building, growing, and nurturing a ten-person engineering
-                    org.
+                    Each one fixes a problem the last one made.
+                    <a href="/stack">See how they run each other →</a>
                 </p>
-
-                <div class="polaroids">
-                    <figure class="polaroid polaroid--tilt-left">
-                        <div class="polaroid-img"
-                            style="background-image:url('./img/thailand-dinner.jpg');"
-                            role="img" aria-label="Team dinner in Thailand"></div>
-                        <figcaption>Offsite dinner, Thailand</figcaption>
-                    </figure>
-                    <figure class="polaroid polaroid--tilt-right">
-                        <div class="polaroid-img"
-                            style="background-image:url('./img/movid-conference.jpg');"
-                            role="img" aria-label="Movid HEP at a conference"></div>
-                        <figcaption>Movid HEP, out in the wild</figcaption>
-                    </figure>
-                </div>
-
-                <p>
-                    At BTE I hired and grew a team of ten developers and PMs
-                    from a one-person shop. Movid HEP went from a notebook
-                    sketch to a Startup Weekend Hartford 2012 win to a
-                    revenue-generating business.
-                </p>
+{%- for product in products %}{% if product.station %}
+                <article class="station">
+                    <div>
+                        <h3><a href="{{ product.href or '/' + product.page }}">{{ product.name }}</a></h3>
+                        <p class="station-when">Bolted down {{ product.station.when }}</p>
+                    </div>
+                    <div>
+                        <p class="station-line">{{ product.station.line }}</p>
+                        <p class="station-problem">New problem: {{ product.station.problem }}</p>
+{% include "latest-update.njk" %}
+                    </div>
+                </article>
+{%- endif %}{% endfor %}
             </div>
         </section>
 
-        <section class="tech" id="tech">
-            <div class="wrap">
-                <h2>Tech I reach for</h2>
-                <p class="section-lede">
-                    I've used a lot of things over the years. These are
-                    today's daily drivers.
-                </p>
-                <ul class="tech-list">
-                    <li>C#</li>
-                    <li>.NET</li>
-                    <li>TypeScript</li>
-                    <li>JavaScript</li>
-                    <li>Vue</li>
-                    <li>Blazor</li>
-                    <li>PostgreSQL</li>
-                    <li>Redis</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>Git</li>
-                </ul>
-                <p class="aside">
-                    Started on Classic ASP, then PHP/MySQL, eventually C# and
-                    .NET. HTML, CSS, and JavaScript have been along for the
-                    whole ride.
-                </p>
-            </div>
-        </section>
-
-        <section class="testimonials" id="testimonials">
-            <div class="wrap">
-                <h2>Nice things people have said</h2>
-
-                <figure class="quote">
-                    <blockquote>
-                        <p>
-                            I've worked with John on a number of complex web dev
-                            projects. He's a pro and someone I can count on,
-                            whether to advise on best approach or dive deep to
-                            resolve some obscure bug. An
-                            <strong>excellent communicator</strong> who's always
-                            made himself accessible to us regardless of
-                            geographic location.
-                        </p>
-                    </blockquote>
-                    <figcaption>David Buonomo, President &amp; CTO, Blue Atlas Interactive</figcaption>
+        <section class="office" id="about">
+            <div class="wrap office-inner">
+                <figure class="plaque">
+                    <figcaption class="plaque-title">Employee of the Month</figcaption>
+                    <img src="/img/me-plaque.jpg" alt="John Farrell, smiling way too hard at a bar" width="500" height="523" loading="lazy" decoding="async" />
+                    <p class="plaque-name"><strong>John Farrell</strong> Chosen by a panel of John Farrell</p>
+                    <ul class="plaque-past" aria-label="Past winners">
+{%- for month in ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] %}
+                        <li><strong>{{ month }}</strong> {{ "Coffee pot" if month == "Jul" else "John F." }}</li>
+{%- endfor %}
+                    </ul>
                 </figure>
+                <div>
+                    <h2>From the front office</h2>
+                    <p>
+                        I used to run a crew of ten humans. Now I run agents
+                        like a small team: they research, plan, write, and
+                        review, and nothing leaves the building until I've
+                        looked at it. On a hot side project that's close to a
+                        hundred commits a month.
+                    </p>
+                    <p>
+                        The interesting part isn't the prompts. (Sorry, prompt
+                        engineers.) It's knowing when to add hands, when to
+                        slow down, and when to send it back. Everyone ships
+                        90%. The last ten points are the whole game.
+                        <a href="/ninety-ninety-ninety-theory">That's my 90/90/90 theory →</a>
+                    </p>
+                    <p>
+                        Software is easy. Humans are the genuinely hard part,
+                        and the genuinely fun part. (The bots are fine. They
+                        don't bring donuts.)
+                    </p>
+                </div>
+            </div>
+        </section>
 
-                <figure class="quote">
+        <section id="warehouse">
+            <div class="wrap">
+                <h2>The warehouse</h2>
+                <p class="section-lede">
+                    Everything else I've built. Some of it runs every day.
+                    Some of it is how I got here.
+                </p>
+                <div class="crate-grid">
+{%- for product in products %}{% if not product.station %}
+{%- set href = product.href or ("/" + product.page if product.page) %}
+                    <article class="crate">
+                        <h3>{% if href %}<a href="{{ href }}">{{ product.name }}</a>{% else %}{{ product.name }}{% endif %}</h3>
+                        <p class="crate-tag">{{ product.crate.tag }}</p>
+                        <p>{{ product.crate.line }}</p>
+{% include "latest-update.njk" %}
+                    </article>
+{%- endif %}{% endfor %}
+                </div>
+            </div>
+        </section>
+
+        <section id="teams">
+            <div class="wrap">
+                <h2>The human crew</h2>
+                <p class="section-lede">
+                    Before the bots there were people. At BTE I grew a
+                    one-person shop into a team of ten developers and PMs.
+                    It's the most rewarding work I've done, and the lunches
+                    were better.
+                </p>
+                <div class="photo-pair">
+                    <figure class="photo">
+                        <img src="/img/thailand-dinner.jpg" alt="Six people smiling around a long dinner table in Thailand" width="2348" height="1440" loading="lazy" decoding="async" />
+                        <figcaption>Offsite dinner, Thailand.</figcaption>
+                    </figure>
+                    <figure class="photo">
+                        <img src="/img/movid-conference.jpg" alt="Three people in matching navy polos at the Movid conference booth" width="960" height="720" loading="lazy" decoding="async" />
+                        <figcaption>Movid HEP at a conference. Matching shirts were required.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="pegboard" id="tech">
+            <div class="wrap">
+                <div class="pegboard-sign">
+                    <h2>Tool crib</h2>
+                    <p>What I reach for now. I started on Classic ASP, so I've earned these.</p>
+                </div>
+                <ul class="tech-list">
+{%- for tool in ["C#", ".NET", "TypeScript", "JavaScript", "Vue", "Blazor", "PostgreSQL", "Redis", "HTML", "CSS", "Git"] %}
+                    <li>{{ tool }}</li>
+{%- endfor %}
+                </ul>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="wrap">
+                <h2>Nice things humans have said</h2>
+                <p class="section-lede">The bots also say nice things, but they say them to everybody.</p>
+                <figure class="quote quote--lead">
                     <blockquote>
                         <p>
                             When I first met John I was surprised by his
                             friendliness, kindness, and tolerance. He's an
                             experienced manager and a talented developer.
-                            <strong>His management style makes the whole team
-                                love him.</strong>
+                            His management style makes the whole team love him.
                             Any team will benefit from working with John.
                         </p>
                     </blockquote>
                     <figcaption>Denis Gvozd, Co-founder, Dev Team Inc</figcaption>
                 </figure>
-
-                <figure class="quote">
-                    <blockquote>
-                        <p>
-                            John has done an <strong>extraordinary job of
-                                sitting down with me, analyzing my problems, and
-                                using outside-the-box thinking</strong> to come
-                            up with creative solutions. Other developers stray
-                            down the wrong path and waste your money because
-                            they don't fully understand your needs.
-                        </p>
-                    </blockquote>
-                    <figcaption>Ryan Andrew, CEO</figcaption>
-                </figure>
-
-                <figure class="quote">
-                    <blockquote>
-                        <p>
-                            John is a talented IT professional who
-                            <strong>consistently receives positive
-                                feedback</strong> on his work and has been
-                            requested to return to client sites as additional
-                            needs arise.
-                        </p>
-                    </blockquote>
-                    <figcaption>Lisa Drew, Senior Technical Recruiter</figcaption>
-                </figure>
-
-                <figure class="quote">
-                    <blockquote>
-                        <p>
-                            Sometimes you come across an individual who really
-                            makes you question your own abilities. John is such
-                            a person. He produces <strong>excellent quality
-                                code</strong> using the right technology and
-                            truly understands the depths of what he's using.
-                        </p>
-                    </blockquote>
-                    <figcaption>Mark Adams, Sr. .NET Developer &amp; Application Architect, JBS Software</figcaption>
-                </figure>
+                <div class="quote-grid">
+                    <figure class="quote">
+                        <blockquote>
+                            <p>
+                                I've worked with John on a number of complex web
+                                dev projects. He's a pro and someone I can count
+                                on, whether to advise on best approach or dive
+                                deep to resolve some obscure bug. An excellent
+                                communicator who's always made himself accessible
+                                to us regardless of geographic location.
+                            </p>
+                        </blockquote>
+                        <figcaption>David Buonomo, President &amp; CTO, Blue Atlas Interactive</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote>
+                            <p>
+                                John has done an extraordinary job of sitting
+                                down with me, analyzing my problems, and using
+                                outside-the-box thinking to come up with creative
+                                solutions. Other developers stray down the wrong
+                                path and waste your money because they don't
+                                fully understand your needs.
+                            </p>
+                        </blockquote>
+                        <figcaption>Ryan Andrew, CEO</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote>
+                            <p>
+                                John is a talented IT professional who
+                                consistently receives positive feedback on his
+                                work and has been requested to return to client
+                                sites as additional needs arise.
+                            </p>
+                        </blockquote>
+                        <figcaption>Lisa Drew, Senior Technical Recruiter</figcaption>
+                    </figure>
+                    <figure class="quote">
+                        <blockquote>
+                            <p>
+                                Sometimes you come across an individual who
+                                really makes you question your own abilities.
+                                John is such a person. He produces excellent
+                                quality code using the right technology and truly
+                                understands the depths of what he's using.
+                            </p>
+                        </blockquote>
+                        <figcaption>Mark Adams, Sr. .NET Developer &amp; Application Architect, JBS Software</figcaption>
+                    </figure>
+                </div>
             </div>
         </section>
+        <script src="/js/floor.js" defer></script>

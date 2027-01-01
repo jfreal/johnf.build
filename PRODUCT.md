@@ -8,7 +8,7 @@ brand
 
 People who might use, follow, or talk about John's projects: solo founders,
 indie hackers, and developers curious how one person ships this much with
-agents. They arrive from a Merge & Tell post, a product page's footer, Reddit,
+agents. They arrive from a social post, a product page's footer, Reddit,
 Hacker News, or LinkedIn, usually skimming on a laptop or a phone. The job
 they're doing: figure out in ~30 seconds what John is building, whether it's
 real, and whether one of the projects is worth trying or following.
@@ -60,7 +60,7 @@ Three-word version: candid, snarky, optimistic.
 - **The voice is the product.** Every line passes the smart-friend-at-a-bar
   test. If it sounds like a LinkedIn post, it's wrong. Craft serves the voice,
   never sands it down.
-- **Specific beats vague, always.** Named projects (Pheidi, Merge & Tell, Screenery),
+- **Specific beats vague, always.** Named projects (Pheidi, NightForge, Screenery),
   checkable numbers (~100 commits/mo on a hot side project), concrete tools
   (Claude Code, sub-agents, MCP, evals). Categories and adjectives are the enemy.
 - **Earn the wink.** Snark only lands on a claim that's already true. Don't
