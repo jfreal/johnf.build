@@ -34,6 +34,8 @@
 
 .floor-robot { position: absolute; height: 26%; padding: 0; background: none; border: 0; cursor: pointer; }
 .floor-robot:focus-visible, .floor-scroll:focus-visible { outline-color: var(--yellow); outline-offset: -4px; }
+/* Yellow vanishes on the day-shift wall, so the robots' outline gets an ink edge on both sides. */
+.floor-robot:focus-visible { box-shadow: 0 0 0 3px var(--ink), inset 0 0 0 7px var(--ink); }
 .floor-say {
     position: absolute;
     /* Until a robot is asked, park it at the top. Left at its static spot below the

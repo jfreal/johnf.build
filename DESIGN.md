@@ -77,4 +77,5 @@ paper below, yellow notes taped to the side.
 ## Accessibility
 
 WCAG 2.1 AA. Focus is a 4px outline: teal on paper, yellow on brick, on the floor
-and in the office, ink on cardboard. Every robot and sign works from the keyboard.
+and in the office, ink on cardboard. Around the robots the yellow has an ink edge,
+because the day-shift wall is pale. Every robot and sign works from the keyboard.
